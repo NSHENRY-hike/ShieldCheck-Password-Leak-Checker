@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShieldCheck | Password Leak Checker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>ShieldCheck</h1>
+            <p class="subtitle">Enter a password to check if it's been leaked in a data breach.</p>
+        </header>
+
+        <div class="input-group">
+            <input type="password" id="passwordInput" placeholder="Enter password..." oninput="updateStrength()">
+        </div>
+        
+        <div class="strength-meter">
+            <div id="strengthBar" class="strength-bar"></div>
+        </div>
+
+        <button onclick="checkLeak()">Check Security</button>
+
+        <div id="result"></div>
+        
+        <footer>
+            <p>Your password is hashed locally and never leaves your browser.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
